@@ -1,4 +1,10 @@
 # ProcurementAnalysisApp
+![Java](https://img.shields.io/badge/Java-8%2B-orange?logo=java)
+![Maven](https://img.shields.io/badge/Maven-3.x-C71A36?logo=apache-maven)
+![Apache POI](https://img.shields.io/badge/Apache%20POI-5.2.3-D22128?logo=apache)
+![JFreeChart](https://img.shields.io/badge/JFreeChart-1.5.3-blue)
+![Jython](https://img.shields.io/badge/Jython-2.7.3-3776AB?logo=python)
+![SLF4J](https://img.shields.io/badge/SLF4J-2.0.7-orange)
 
 A comprehensive Java-based desktop application for analyzing public procurement data using CPV (Common Procurement Vocabulary) codes. The application provides powerful data analysis, visualization, and AI-powered insights for procurement decision-making.
 > **Note**: This project was developed with AI assistance as a learning and development tool, alongside traditional programming methods.
@@ -65,20 +71,21 @@ The application requires the two Excel files in my GitHub repo:
 
 ## Getting Started
 
-### Prerequisites
-- Java Development Kit (JDK) 8 or higher
-- Maven 3.x
-- Excel files with procurement data and CPV codes
-
-### Building the Project
+**Prerequisites:** Java 8+, Maven 3.x
 ```bash
-mvn clean install
+# Clone the repository
+git clone https://github.com/bughi04/ProcurementAnalysisApp.git
+cd ProcurementAnalysisApp
+
+# Run the application
+mvn clean javafx:run
 ```
 
-### Running the Application
-```bash
-mvn exec:java
-```
+The application requires two Excel files to function:
+- **paap-2024-site.xlsx** (included) - Sample procurement data
+- **lista-coduri-cpv-romana-engleza.xlsx** (included) - CPV codes dictionary
+
+The application will prompt you to load these files on first launch.
 
 ## Usage Workflow
 
