@@ -7,7 +7,7 @@
 ![SLF4J](https://img.shields.io/badge/SLF4J-2.0.7-orange)
 
 A comprehensive Java-based desktop application for analyzing public procurement data using CPV (Common Procurement Vocabulary) codes. The application provides powerful data analysis, visualization, and AI-powered insights for procurement decision-making.
-> **Note**: This project was developed with AI assistance as a learning and development tool, alongside traditional programming methods.
+> **Note**: This project was designed and implemented by me, with selective use of AI tools for research, refactoring, and productivity - similar to modern IDE assistance.
 
 ## Features
 
